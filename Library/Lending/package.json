@@ -16,10 +16,10 @@
     "ci": "cd $INIT_CWD && yarn test --passWithNoTests && yarn lint:ci && tsc -b .frontend/tsconfig.json"
   },
   "dependencies": {
-    "@cratis/arc": "25.56.0",
-    "@cratis/arc.react": "25.56.0",
-    "@cratis/arc.react.mvvm": "25.56.0",
-    "@cratis/arc.vite": "25.56.0",
+    "@cratis/arc": "25.61.0",
+    "@cratis/arc.react": "25.61.0",
+    "@cratis/arc.react.mvvm": "25.61.0",
+    "@cratis/arc.vite": "25.61.0",
     "@cratis/components": "4.85.3",
     "@cratis/fundamentals": "7.38.0",
     "allotment": "1.20.6",
