@@ -10,10 +10,16 @@ The board describes the application's structure; it is not a live event-log view
 - Docker with Compose v2 for the running-app path.
 - A browser. No Node.js or frontend build is needed.
 
-NuGet versions are pinned in the repository's `Directory.Packages.props`:
-Arc, Arc.Chronicle, Arc.MongoDB, and `Cratis.Arc.Screenplay.Embedded` **22.50.4**;
-Chronicle.AspNetCore **19.31.10**. The Compose image is
-`cratis/chronicle:19.31.10-development`.
+Three things are pinned in different places:
+
+- **Application packages.** `Cratis.Arc`, `Cratis.Arc.Chronicle`, `Cratis.Arc.MongoDB`,
+  `Cratis.Arc.Screenplay.Embedded` and `Cratis.Chronicle.AspNetCore` take their
+  versions from the repository's [`Directory.Packages.props`](../../Directory.Packages.props).
+  Automated dependency updates move them, so check that file for the current versions.
+- **Tools.** The Cratis CLI is pinned in [`../.config/dotnet-tools.json`](../.config/dotnet-tools.json).
+- **Server image.** [`docker-compose.yml`](./docker-compose.yml) pins
+  `cratis/chronicle:19.31.10-development` on its own. It is not updated with the
+  client packages and has not been re-qualified against their current versions.
 
 ## Open the runtime view — about five minutes
 

@@ -9,9 +9,10 @@ view the model.
 ## Versions and prerequisites
 
 - .NET SDK **11.0.100**; the repository permits .NET 11 feature-band updates.
-- Marten **9.49.0**; WolverineFx, WolverineFx.Marten, WolverineFx.Http, and
-  WolverineFx.RuntimeCompilation **6.49.0**.
-  These stable NuGet versions are pinned in `../../Directory.Packages.props`.
+- Marten, WolverineFx, WolverineFx.Marten, WolverineFx.Http and
+  WolverineFx.RuntimeCompilation, at the stable NuGet versions pinned in
+  [`../../Directory.Packages.props`](../../Directory.Packages.props). Automated
+  dependency updates move them, so check that file for the current versions.
 - Cratis CLI **3.24.0**, restored by the commands below.
 - For the first viewing option: VS Code with extension **cratis.screenplay 4.48.0**.
 - Optional: Docker with Compose v2 to run the HTTP application.
