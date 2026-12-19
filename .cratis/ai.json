@@ -11,7 +11,8 @@
   "profiles": [
     "cratis/documentation",
     "cratis/engineering/csharp",
-    "cratis/engineering/typescript"
+    "cratis/engineering/typescript",
+    "cratis/direct"
   ],
   "languages": [
     "csharp",

@@ -1,3 +1,5 @@
+First, read the shared rules at `.cratis/ai/rules/general.md` from the repository root.
+
 # Samples — project context
 
 Runnable event sourcing and CQRS samples for the Cratis stack — from a small
