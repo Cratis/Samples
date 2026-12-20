@@ -59,7 +59,7 @@ describe('when capturing an idea in two steps', () => {
         });
 
         await fillBothSteps();
-        submittedIdeas.should.be.empty;
+        submittedIdeas.should.have.lengthOf(0);
         await waitFor(() => button('Add to board').disabled.should.be.false);
         click('Add to board');
         await screen.findByRole('textbox', { name: 'Title' });
