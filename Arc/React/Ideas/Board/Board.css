@@ -286,6 +286,15 @@
     font-weight: 700;
 }
 
+.capture-idea-stepper {
+    margin-bottom: 1.25rem;
+}
+
+.capture-idea-stepper h2 {
+    margin: 0 0 1rem;
+    color: var(--cratis-text-color);
+}
+
 .capture-idea__intro {
     margin: 0 0 1.1rem;
     color: var(--cratis-text-color-secondary);
