@@ -47,8 +47,8 @@
     <!-- Testing & Specifications -->
     <PackageVersion Include="Cratis.Specifications" Version="5.3.0" />
     <PackageVersion Include="Cratis.Specifications.XUnit.v3" Version="5.3.0" />
-    <PackageVersion Include="xunit.v3" Version="4.0.2" />
-    <PackageVersion Include="xunit.v3.mtp-off" Version="4.0.2" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+    <PackageVersion Include="xunit.v3.mtp-off" Version="4.0.4" />
     <PackageVersion Include="Cratis.Specifications.XUnit" Version="5.3.0" />
     <PackageVersion Include="Testcontainers" Version="4.16.0" />
     <PackageVersion Include="xunit" Version="2.9.3" />
