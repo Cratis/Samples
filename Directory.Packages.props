@@ -50,7 +50,7 @@
     <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <PackageVersion Include="xunit.v3.mtp-off" Version="4.0.4" />
     <PackageVersion Include="Cratis.Specifications.XUnit" Version="5.4.1" />
-    <PackageVersion Include="Testcontainers" Version="4.16.0" />
+    <PackageVersion Include="Testcontainers" Version="4.17.0" />
     <PackageVersion Include="xunit" Version="2.9.3" />
     <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
     <PackageVersion Include="NSubstitute" Version="6.2.0" />

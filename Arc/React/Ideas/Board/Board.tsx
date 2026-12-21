@@ -8,6 +8,7 @@ import { ProgressSpinner } from '@cratis/components/Display';
 import { FaBolt, FaMagnifyingGlass, FaPlus, FaWandMagicSparkles } from 'react-icons/fa6';
 import { BoardViewModel } from './BoardViewModel';
 import { CaptureIdeaDialog } from './CaptureIdeaDialog';
+import { CaptureIdeaStepper } from './CaptureIdeaStepper';
 import { Idea } from './Idea';
 import { ObserveIdeas } from './ObserveIdeas';
 import './Board.css';
@@ -57,6 +58,8 @@ export const Board = withViewModel(BoardViewModel, ({ viewModel }) => {
                     <div><strong>Direct</strong><span>current-state write</span></div>
                 </div>
             </section>
+
+            <CaptureIdeaStepper />
 
             <section className="board-surface" aria-labelledby="board-title">
                 <div className="board-surface__heading">

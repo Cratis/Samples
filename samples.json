@@ -211,7 +211,8 @@
       "highlights": [
         "Use ConceptAs values and validators in a model-bound Arc command",
         "Generate TypeScript command, query, and read-model contracts",
-        "Compose React MVVM, an observable query, and a Cratis CommandDialog"
+        "Capture ideas through a CommandDialog or a validation-aware CommandStepper",
+        "Combine React MVVM with a live observable query"
       ],
       "verification": [
         "dotnet build Arc/React/Arc.React.csproj --configuration Debug",
