@@ -13,12 +13,12 @@
     "ci": "yarn test && yarn lint:ci && yarn compile && yarn build"
   },
   "dependencies": {
-    "@cratis/arc": "25.79.6",
-    "@cratis/arc.react": "25.79.6",
-    "@cratis/arc.react.mvvm": "25.79.6",
-    "@cratis/arc.vite": "25.79.6",
+    "@cratis/arc": "25.81.1",
+    "@cratis/arc.react": "25.81.1",
+    "@cratis/arc.react.mvvm": "25.81.1",
+    "@cratis/arc.vite": "25.81.1",
     "@cratis/components": "4.86.1",
-    "@cratis/fundamentals": "7.39.2",
+    "@cratis/fundamentals": "7.40.0",
     "mobx": "7.0.6",
     "mobx-react": "10.0.2",
     "react": "19.3.1",
