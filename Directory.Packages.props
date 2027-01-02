@@ -4,16 +4,16 @@
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Cratis.Fundamentals" Version="7.42.0" />
-    <PackageVersion Include="Cratis.Metrics.Roslyn" Version="7.42.0" />
-    <PackageVersion Include="Cratis" Version="25.95.2" />
-    <PackageVersion Include="Cratis.Arc" Version="25.95.2" />
-    <PackageVersion Include="Cratis.Arc.MongoDB" Version="25.95.2" />
-    <PackageVersion Include="Cratis.Arc.ProxyGenerator.Build" Version="25.95.2" />
-    <PackageVersion Include="Cratis.Arc.Swagger" Version="25.95.2" />
-    <PackageVersion Include="Cratis.Arc.Chronicle" Version="25.95.2" />
-    <PackageVersion Include="Cratis.Arc.Chronicle.Testing" Version="25.95.2" />
-    <PackageVersion Include="Cratis.Arc.Screenplay.Embedded" Version="25.95.2" />
+    <PackageVersion Include="Cratis.Fundamentals" Version="7.42.1" />
+    <PackageVersion Include="Cratis.Metrics.Roslyn" Version="7.42.1" />
+    <PackageVersion Include="Cratis" Version="25.97.0" />
+    <PackageVersion Include="Cratis.Arc" Version="25.97.0" />
+    <PackageVersion Include="Cratis.Arc.MongoDB" Version="25.97.0" />
+    <PackageVersion Include="Cratis.Arc.ProxyGenerator.Build" Version="25.97.0" />
+    <PackageVersion Include="Cratis.Arc.Swagger" Version="25.97.0" />
+    <PackageVersion Include="Cratis.Arc.Chronicle" Version="25.97.0" />
+    <PackageVersion Include="Cratis.Arc.Chronicle.Testing" Version="25.97.0" />
+    <PackageVersion Include="Cratis.Arc.Screenplay.Embedded" Version="25.97.0" />
     <PackageVersion Include="Aspire.AppHost.Sdk" Version="13.6.5" />
     <PackageVersion Include="Aspire.Hosting.AppHost" Version="13.6.5" />
     <PackageVersion Include="Aspire.Hosting.JavaScript" Version="13.6.5" />
